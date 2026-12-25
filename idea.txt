@@ -1,0 +1,26 @@
+header:
+my CV title
+edit and submit button
+
+app.jsx after header switches between edit screen filled with forms
+to CV screen
+
+app will have a state of 3 objects and use object unpacking to change the individual attribute
+and change state on each keystroke
+
+setter functions gets passed down to edit for each state
+
+https://rmathr.github.io/cv-project/
+
+
+
+
+
+
+3 way 2 on top 1 on bottom grid
+education and experience are flexbox two items to fit 
+how to make font change in response?
+make top bar hideable, and then fade back in when cursor is on top of screen
+
+
+navigation bar goes up and down when cursor goes up in submit mode
